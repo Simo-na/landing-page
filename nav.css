@@ -1,0 +1,248 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    width: 100%;
+    min-height: 100vh;
+    background-color: rgb(237, 232, 232);
+}
+nav{
+    background-color: rgb(241, 239, 239);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 80px;
+    padding: 25px 53px;
+}
+nav .logo{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 7px;
+}
+nav .logo img{
+    width: 60px;
+}
+nav .logo span{
+    font-size: 30px;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bolder;
+}
+nav .navlinks{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 21px;
+    list-style: none;
+}
+nav .navlinks li a{
+    text-decoration: none;
+    color: rgb(56, 56, 56);
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 20px;
+    transition: 1s;
+
+}
+nav .navlinks li a:hove{
+    border-bottom: 2px solid grey;
+}
+nav .navlinks li a:active{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: bolder;
+}
+
+
+
+
+
+/* just trying out this styling so delete if after if it disrupts your code */
+nav .navlinks li::before{
+    content: '';
+    width: 0%;
+    height: 4px;
+    background-color: black;
+    transition: 3s;
+    display: block;
+    margin: auto;
+}
+nav .navlinks li:hover::after{
+    width: 100%;
+}
+
+
+
+
+
+@media (max-width: 764px) {
+    nav{
+        gap: 10px;
+        display: flex;
+        flex-direction: column;
+        height: 110px;
+    }
+    nav .navlinks li a{
+        font-size: 13px;
+        font-family: 'Times New Roman', Times, serif;
+
+    }
+    
+}
+
+.hero{
+    display: flex;
+    
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0,0.5)), url(images/mira-edge-bg.jpeg);
+}
+.hero h1{
+    color: white;
+    font-weight: bolder;
+    font-family:Arial, Helvetica, sans-serif ;
+    padding: 50px 0 40px 0;
+    font-size: 60px;
+    max-width: 60%;
+    text-align: center;
+
+
+}
+.hero p{
+    color: white;
+    font-size: 20px;
+    max-width: 55%;
+    text-align: center;
+    padding-bottom: 40px;
+}
+.hero .btn{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 40px;
+    width: 400px;
+}
+.hero .btn button{
+    padding: 20px;
+    border: none;
+    border-radius: 30px;
+    font-size: 15px;
+
+}
+.hero .btn button:hover{
+    background-color: rgb(18, 18, 19);
+    color: white;
+    border-bottom: 2px solid white;
+    
+}
+.hero .btn #uniq{
+    background-color: transparent;
+    border: 2px solid white;
+    color: white;
+}
+
+@media (max-width: 764px) {
+    .hero h1{
+        font-size: 43px;
+        max-width: 90%;
+    }
+    .hero p{
+        font-size: 25px;
+        max-width: 90%;
+    }
+    .hero .btn{
+        display: flex;
+        flex-direction: column;
+    }
+    
+}
+
+
+/* styling the about section */
+.about{
+    background-color: azure;
+    padding: 50px 53px;
+}
+.about .about-header{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px 0;
+
+}
+.about .about-header h2{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 26px;
+}
+.about .about-header hr{
+    width: 20%;
+    border: 3px solid black;
+    border-radius: 5px;
+    margin: 15px 0;
+}
+.about .about-header #uniq2{
+    color: rgb(151, 149, 149);
+    text-align: center;
+}
+
+.about .about-text-image{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.about .about-text-image .about-text{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+
+}
+.about .about-text-image .about-text h3{
+    font-size: 26px;
+    max-width: 60%;
+}
+.about .about-text-image .about-text p{
+    font-weight: 400;
+    font-size: 18px;
+    max-width: 80%;
+}
+.about .about-text-image .about-text #learn{
+    width: 250px;
+    padding: 15px;
+    background-color: black;
+    color: white;
+    font-weight: bolder;
+    border: none;
+    border-radius: 20px;
+}
+.about .about-text-image .about-text #learn:hover{
+    background-color: white;
+    color: black;
+    border-bottom: 1px solid black;
+}
+.about-text-image .about-image{
+    border: 2px solid aliceblue;
+    border-radius: 10px;
+    box-shadow: 2px 2px 4px rgb(80, 79, 79);
+}
+
+
+
+
+/* media queries for the about section */
+@media (max-width: 764px) {
+    .about .about-text-image{
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+    .about .about-text-image .about-image img{
+        width: 400px;
+        
+        
+    }
+
+    
+}
